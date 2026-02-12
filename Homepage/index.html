@@ -1,212 +1,177 @@
 <!DOCTYPE html>
 <html lang="pt-br">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Banco Rubro</title>
-    <link rel="stylesheet" href="../root.css" />
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
-      rel="stylesheet"
-    />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="homeStyle.css" />
-  </head>
 
-  <body>
-    <!-- Header -->
-    <header>
-      <div class="container py-3 justify-content-space-between">
-        <!-- Logo -->
-        <div class="banco d-flex align-items-center">
-          <img src="../Imgs/logo.png" class="logo" />
-          <span class="ms-1">Rubro</span>
-        </div>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Banco Rubro</title>
+  <link rel="stylesheet" href="../root.css" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="homeStyle.css" />
+</head>
 
-        <div class="menu-container">
-          <!-- Menu 1 -->
-          <div class="menu">
-            <button class="hamburger" aria-label="Abrir Menu Conta">
-              Sobre
-            </button>
-            <nav class="menu-panel">
-              <a href="#">Conta Corrente</a>
-              <a href="#">Cartão</a>
-              <a href="#">Investimentos</a>
-              <a href="#">Seguros</a>
-            </nav>
-          </div>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container py-3 justify-content-space-between">
+      <!-- Logo -->
+      <div class="banco d-flex align-items-center">
+        <img src="../Imgs/logo.png" class="logo" />
+        <span class="ms-1">Rubro</span>
+      </div>
 
-          <!-- Menu 2 -->
-          <div class="menu">
-            <button class="hamburger" aria-label="Abrir Menu Benefícios">
-              Contatos
-            </button>
-            <nav class="menu-panel">
-              <a href="#">Cashback</a>
-              <a href="#">Milhas</a>
-              <a href="#">Consultoria</a>
-            </nav>
-          </div>
-
-          <!--TENTNDO O NGC AQUI--- QUALQUER COISA É SÓ COMENTAR ESSA PARTE! -->
-          <div class="menu">
-            <input type="checkbox" id="toggle-historia" hidden>
-            <label for="toggle-historia" class="historia-link">Nossa história</label>
-            
-            <section class="painel-historia">
-              <div class="conteudo-historia">
-                
-                <p>
-                  O Banco Rubro nasceu da ideia de unir tradição e inovação a partir da ideia do renomado
-                  conde DexVram. Ele precisava de um banco que fosse o mais vermelho e bonito possível.
-                  <br>
-                  Desde 2025, ajudamos nossos clientes a investir com propósito e segurança.
-                </p>
-              </div>
-            </section>
-          </div>
-
-        </div>
-
-
-        
-
-        <div class="d-flex flex-direction-row" style="gap: 2vw">
-          <button class="rubroplus">
-            Rubro 
-            <a href="../Login/login.html"><span class="plus">PLUS</span></a>
+      <div class="menu-container">
+        <!-- Menu 1 -->
+        <div class="menu">
+          <button class="hamburger" aria-label="Abrir Menu Conta">
+            Sobre
           </button>
-          <a href="../Cadastro/cadastro.html"><button class="rubrostandard">Quero ser Rubro</button></a>
-          <a href="../Login/login.html"><button class="rubrostandard">Entrar</button></a>
+          <nav class="menu-panel">
+            <a href="#">Conta Corrente</a>
+            <a href="#">Cartão</a>
+            <a href="#">Investimentos</a>
+            <a href="#">Seguros</a>
+          </nav>
+        </div>
+
+        <!-- Menu 2 -->
+        <div class="menu">
+          <button class="hamburger" aria-label="Abrir Menu Benefícios">
+            Contatos
+          </button>
+          <nav class="menu-panel">
+            <a href="#">Cashback</a>
+            <a href="#">Milhas</a>
+            <a href="#">Consultoria</a>
+          </nav>
+        </div>
+
+        <!--TENTNDO O NGC AQUI--- QUALQUER COISA É SÓ COMENTAR ESSA PARTE! -->
+        <div class="menu">
+          <input type="checkbox" id="toggle-historia" hidden>
+          <label for="toggle-historia" class="historia-link">Nossa história</label>
+
+          <section class="painel-historia">
+            <div class="conteudo-historia">
+
+              <p>
+                O Banco Rubro nasceu da ideia de unir tradição e inovação a partir da ideia do renomado
+                conde DexVram. Ele precisava de um banco que fosse o mais vermelho e bonito possível.
+                <br>
+                Desde 1325, ajudamos nossos clientes a investir com propósito e segurança.
+              </p>
+            </div>
+          </section>
         </div>
       </div>
-    </header>
 
-    <!--Tentando um carrossel-->
-    <div class="carrossel">
-      <div class="slides">
-        <div class="slide">
-          <img src="../Imgs/AppRubro.png"/>
-        </div>
-
-        <div class="slide">
-          <img src="../Imgs/CartaoRubro.png"/>
-        </div>
-
-        <div class="slide">
-          <img src="../Imgs/Consorcio.png"/>
-        </div>
+      <div class="d-flex flex-direction-row" style="gap: 2vw">
+        <a href="../Cadastro/cadastro.html"><button class="rubrostandard">Quero ser Rubro</button></a>
+        <button onclick="logar()" class="rubrostandard">Entrar</button>
       </div>
-      <button class="prev">❮</button>
-      <button class="next">❯</button>
+    </div>
+  </header>
+
+  <!--Tentando um carrossel-->
+  <div class="carrossel">
+    <div class="slides">
+      <div class="slide">
+        <img src="../Imgs/AppRubro1.png" />
+      </div>
+
+      <div class="slide">
+        <img src="../Imgs/CartaoDasTrevas.png" />
+      </div>
+
+      <div class="slide">
+        <img src="../Imgs/ConsorcioRubro.png" />
+      </div>
+    </div>
+    <button class="prev">❮</button>
+    <button class="next">❯</button>
+  </div>
+
+  <!-- Body -->
+  <main class="container mt-4">
+    <div class="text-center mb-5">
+      <h2>Deixe seu sangue render!</h2>
+      <p>
+        Junte-se ao Banco Vampiro e descubra como suas finanças podem viver
+        para sempre. Segurança, poder e elegância em cada transação.
+      </p>
     </div>
 
-    <!-- Body -->
-    <main class="container mt-4">
-      <div class="text-center mb-5">
-        <h2>Deixe seu sangue render!</h2>
-        <p>
-          Junte-se ao Banco Vampiro e descubra como suas finanças podem viver
-          para sempre. Segurança, poder e elegância em cada transação.
-        </p>
-      </div>
-      <!--CARDS ARRUMADINHOS-->
+    <!-- GRID DE SERVIÇOS-->
+    <div class="servicos-grid">
+      <h3 class="section-title">Nossos Serviços</h3>
 
-      <div class="slider">
-        <div class="lSlides">
-          <div class="lSlide">
-            
-            <div class="container">
-              <div class="row">
-                <div class="col-sm">
-                  <div class="card" style="width: 18rem;">
-                    <img class="card-img-top" src="../Imgs/CartaoRubro.png" alt="Card image cap">
-                      <div class="card-body">
-                        <p class="card-text">Conta - Poupança</p>
-                      </div>
-                  </div>
-              </div>
-          </div>
-        </div>
-        <div class="lSlides">
-          <div class="lSlide">
-            
-            <div class="container">
-              <div class="row">
-                <div class="col-sm">
-                  <div class="card" style="width: 18rem;">
-                    <img class="card-img-top" src="../Imgs/Consorcio.png" alt="Card image cap">
-                      <div class="card-body">
-                        <p class="card-text">Viagens e Castelos</p>
-                      </div>
-                  </div>
-              </div>
-          </div>
-        </div>
-        <div class="lSlides">
-          <div class="lSlide">
-            
-            <div class="container">
-              <div class="row">
-                <div class="col-sm">
-                  <div class="card" style="width: 18rem;">
-                    <img class="card-img-top" src="../Imgs/AppRubro.png" alt="Card image cap">
-                      <div class="card-body">
-                        <p class="card-text">Conta - Poupança</p>
-                      </div>
-                  </div>
-              </div>
-          </div>
-        </div>
-        <div class="lSlides">
-          <div class="lSlide">
-            
-            <div class="container">
-              <div class="row">
-                <div class="col-sm">
-                  <div class="card" style="width: 18rem;">
-                    <img class="card-img-top" src="../Imgs/AppRubro.png" alt="Card image cap">
-                      <div class="card-body">
-                        <p class="card-text">N sei oq n sei oq</p>
-                      </div>
-                  </div>
-              </div>
+      <div class="grid-container">
+        <div class="servico-item">
+          <div class="card">
+            <img class="card-img-top" src="../Imgs/ContaGlobal.png" alt="Conta Global">
+            <div class="card-body">
+              <a href="https://earth.google.com/web/@0,-1.15710029,0a,22251752.77375655d,35y,0h,0t,0r/data=CgRCAggBMikKJwolCiExT0VJNVJhN2ZLMVBPX0xZQzhHMnlZQUtXWTdOeWRWazUgAToDCgEwQgIIAEoICMGy5pMEEAE"
+                target="_blank">
+                <p class="card-text">Conta Global</p>
+              </a>
+            </div>
           </div>
         </div>
 
-        <div class="lSlides">
-          <div class="lSlide">
-            
-            <div class="container">
-              <div class="row">
-                <div class="col-sm">
-                  <div class="card" style="width: 18rem;">
-                    <img class="card-img-top" src="../Imgs/AppRubro.png" alt="Card image cap">
-                      <div class="card-body">
-                        <p class="card-text">Pipipippopopo</p>
-                      </div>
-                  </div>
-              </div>
+        <div class="servico-item">
+          <div class="card">
+            <img class="card-img-top" src="../Imgs/Hospedaria.png" alt="Hospedagem">
+            <div class="card-body">
+              <a href="https://www.airbnb.com.br/experiences/2629187?adults=2&checkin=2025-12-01&location=Transilv%C3%A2nia%2C%20Rom%C3%AAnia&currentTab=experience_tab&federatedSearchId=14ec1b90-4b08-41c5-8f4d-6e7fa09cb99c&searchId=937cfb42-6821-4d63-9397-d840befa5b4e&sectionId=c57fedc8-d662-4bf4-94e4-261c44179ae4"
+                target="_blank">
+                <p class="card-text">Hospedagem</p>
+              </a>
+            </div>
           </div>
         </div>
-        
-        <button class="btn prev">⟨</button>
-        <button class="btn next">⟩</button>
+
+        <div class="servico-item">
+          <div class="card">
+            <img class="card-img-top" src="../Imgs/morcegoGordo.png" alt="Conta Renda Fixa">
+            <div class="card-body">
+              <p class="card-text">Conta Renda Fixa</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="servico-item">
+          <div class="card">
+            <img class="card-img-top" src="../Imgs/ServicosBenefic.png" alt="Serviços Beneficentes">
+            <div class="card-body">
+              <a href="ongsbrasil.com.br/default.asp?Pag=1&Destino=Instituicoes&Estado=SP&Cidade=Campinas"
+                target="_blank">
+                <p class="card-text">Serviços Beneficentes</p>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="servico-item">
+          <div class="card">
+            <img class="card-img-top" src="../Imgs/Investimentos.png" alt="Investimentos">
+            <div class="card-body">
+              <p class="card-text">Investimentos</p>
+            </div>
+          </div>
+        </div>
       </div>
-    </main>
-    <br><br><br>
-    <!-- Footer -->
-    <footer>
-      <div class="container py-3">
-        <div>Desenvolvedores: Ana C, Matheus M, Rafaela F, Vinicius M</div>
-        <div>Rubro™ 2025</div>
-      </div>
-    </footer>
-    <script src="js.js"></script>
-    <script src="../script.js"></script>
-  </body>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container py-3">
+      <div>Desenvolvedores: Ana C, Matheus M, Rafaela F, Vinicius M</div>
+      <div>Rubro™ 2025</div>
+    </div>
+  </footer>
+  <script src="../script.js"></script>
+</body>
+
 </html>

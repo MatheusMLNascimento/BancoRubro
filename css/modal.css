@@ -1,0 +1,200 @@
+@import url("../root.css");
+/* Modal fallback styles used by script.js injection */
+/* Modal shared styles (legacy-like) */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.emprestimo-card {
+    background: rgba(255, 255, 255, .9);
+    border-radius: 8px
+}
+
+.parcela-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px solid rgba(0, 0, 0, .04)
+}
+
+.btn-success {
+    background: #28a745;
+    color: #fff
+}
+
+.btn-danger {
+    background: #a94442;
+    color: #fff
+}
+
+.btn-secondary {
+    background: #6c757d;
+    color: #fff
+}
+
+.btn-primary {
+    background: #8a2be2;
+    color: #fff
+}
+
+.btn {
+    padding: 8px 14px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer
+}
+
+.modal-btns button,
+.modal-footer button {
+    padding: 10px 16px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600
+}
+
+.modal-btns,
+.modal-footer {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+    margin-top: 16px
+}
+
+.modal-content .lista-parcelas {
+    max-height: 55vh;
+    overflow: auto;
+    padding-right: 8px
+}
+
+.modal-content h2 {
+    margin: 0 0 18px 0;
+    text-align: center;
+    font-size: 28px
+}
+
+.modal-content {
+    background: #fff;
+    color: #111;
+    max-width: 760px;
+    width: 100%;
+    border-radius: 10px;
+    padding: 28px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .3);
+    box-sizing: border-box;
+    overflow: hidden
+}
+
+.modal-bg {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, .45);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    z-index: 9999
+}
+
+.modal-bg {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, .45);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    z-index: 9999
+}
+
+.modal-content {
+    background: #fff;
+    color: #111;
+    max-width: 760px;
+    width: 100%;
+    border-radius: 10px;
+    padding: 28px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .3);
+    box-sizing: border-box;
+    overflow: hidden
+}
+
+.modal-content h2 {
+    margin: 0 0 18px 0;
+    text-align: center;
+    font-size: 28px
+}
+
+.modal-content .lista-parcelas {
+    max-height: 55vh;
+    overflow: auto;
+    padding-right: 8px
+}
+
+.modal-btns,
+.modal-footer {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+    margin-top: 16px
+}
+
+.modal-btns button,
+.modal-footer button {
+    padding: 10px 16px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600
+}
+
+.btn {
+    padding: 8px 14px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer
+}
+
+.btn-primary {
+    background: #007bff;
+    color: #fff
+}
+
+.btn-secondary {
+    background: #6c757d;
+    color: #fff
+}
+
+.btn-danger {
+    background: #a94442;
+    color: #fff
+}
+
+.btn-success {
+    background: #28a745;
+    color: #fff
+}
+
+.parcela-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px solid rgba(0, 0, 0, .04)
+}
+
+.emprestimo-card {
+    background: rgba(255, 255, 255, .9);
+    border-radius: 8px
+}

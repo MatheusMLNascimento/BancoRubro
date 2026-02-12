@@ -1,6 +1,11 @@
 @import url("../root.css");
 @import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative&display=swap');
 
+html,
+body {
+  zoom: 0.90;
+}
+
 body {
   margin: 0;
   font-family: 'Cinzel Decorative', cursive;
@@ -26,7 +31,8 @@ footer {
 }
 
 .corpse {
-  background-image: url('../imgs/ImagemCidade.png');
+  /*background-image: url('../imgs/ImagemCidade.png');*/
+  background-color: #560c0c;
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -55,22 +61,24 @@ footer {
   body {
     font-size: 1rem;
   }
+
   .login-container {
     min-width: 60vw;
   }
 }
 
-label, input {
-    border-radius: 15px;
-    border: none;
+label,
+input {
+  border-radius: 15px;
+  border: none;
 }
 
 input {
-    font-size: larger;
-    font-weight: bold;
-    width: 100%;
-    padding: 10px 40px 10px 10px;
-    font-size: 16px;
+  font-size: larger;
+  font-weight: bold;
+  width: 100%;
+  padding: 10px 40px 10px 10px;
+  font-size: 16px;
 }
 
 .login-container h2 {
@@ -82,7 +90,8 @@ input {
   width: 250px;
 }
 
-.olho, #iconeOlho {
+.olho,
+#iconeOlho {
   border: none;
   background: none;
   justify-content: center;

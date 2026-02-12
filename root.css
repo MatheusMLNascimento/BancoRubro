@@ -8,6 +8,11 @@
 
 @import url("https://fonts.googleapis.com/css2?family=Cinzel+Decorative&display=swap");
 
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
 body {
   margin: 0;
   font-family: "Cinzel Decorative", cursive;
@@ -31,7 +36,7 @@ footer {
 }
 
 footer {
-  position: fixed;
+  position: relative;
   background-color: var(--primary-color);
   bottom: 0;
   width: 100%;
@@ -80,23 +85,29 @@ header .container,
     padding: 0;
     margin: 0;
   }
-  header, footer {
+
+  header,
+  footer {
     padding-left: 0.5%;
     padding-right: 0.5%;
     font-size: 0.95rem;
   }
-  header .container, .container {
+
+  header .container,
+  .container {
     flex-direction: column;
     gap: 10px;
     align-items: stretch;
     padding: 0 5px;
   }
+
   .flex-section {
     flex-direction: column;
     gap: 10px;
     margin-bottom: 15px;
     padding: 0 5px;
   }
+
   .flex-box {
     min-width: 0;
     width: 100%;
@@ -105,23 +116,368 @@ header .container,
     margin: 0 auto;
     border-radius: 7px;
   }
+
   footer {
     height: 50px;
     font-size: 0.7rem;
     padding: 5px 0;
   }
+
   .icon-white {
     font-size: 1.2em;
   }
-  img, .logo, .header-img {
+
+  img,
+  .logo,
+  .header-img {
     max-width: 90vw;
     height: auto;
     display: block;
     margin: 0 auto;
   }
-  input, button, select, textarea {
+
+  input,
+  button,
+  select,
+  textarea {
     font-size: 1em;
     width: 100%;
     box-sizing: border-box;
+  }
+}
+
+/* Mobile-first enhancements: make small screens behave more like desktop
+   by resetting the global zoom applied for desktop and adjusting modal
+   layout to be full-width and touch-friendly. */
+@media (max-width: 680px) {
+
+  /* undo desktop global scale so fonts remain legible on phones */
+  html,
+  body {
+    zoom: 1 !important;
+  }
+
+  /* Stack header sections and increase tappable areas */
+  header .container,
+  .container {
+    padding: 0 12px;
+    gap: 12px;
+  }
+
+  .flex-section {
+    gap: 12px;
+  }
+
+  /* Make boxes full width and easier to tap */
+  .flex-box {
+    flex: 1 1 100%;
+    min-width: 0;
+    padding: 14px;
+  }
+
+  /* Modal improvements for phones */
+  .modal-bg {
+    padding: 10px !important;
+    align-items: flex-start !important;
+    overflow-y: auto;
+    background: rgba(0, 0, 0, 0.36) !important;
+  }
+
+  .modal-content {
+    width: 95vw !important;
+    max-width: 95vw !important;
+    margin: 8px auto !important;
+    padding: 16px !important;
+    border-radius: 10px !important;
+    max-height: 92vh !important;
+    overflow: auto !important;
+    box-sizing: border-box !important;
+  }
+
+  .modal-content h2 {
+    font-size: 1.25rem !important;
+  }
+
+  .modal-body {
+    max-height: calc(72vh) !important;
+    overflow-y: auto !important;
+  }
+
+  /* Footer buttons: make full-width stack on very narrow screens */
+  .modal-footer {
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+  }
+
+  .modal-footer button {
+    min-width: 44%;
+    margin: 6px !important;
+  }
+
+  /* Ensure inputs are comfortable to tap */
+  input[type="text"],
+  input[type="number"],
+  textarea,
+  select {
+    padding: 12px !important;
+    font-size: 1rem !important;
+    border-radius: 8px !important;
+  }
+
+  /* Reduce content density where necessary */
+  .parcela-item {
+    padding: 12px 8px !important;
+  }
+}
+
+/* Global modal overrides: keep modal background transparent and ensure footer buttons are static
+   so modal buttons don't overlap inputs. Use !important to ensure consistency across pages. */
+.modal-bg {
+  background: transparent !important;
+}
+
+.modal-content button,
+.modal-content .btn {
+  position: static !important;
+  top: auto !important;
+  transform: none !important;
+}
+
+.modal-footer {
+  width: 100%;
+  display: flex !important;
+  justify-content: flex-end !important;
+  gap: 12px !important;
+  padding-top: 12px !important;
+}
+
+/* -----------------------------
+   COMMON COMPONENTS (consolidated)
+   Moved here to avoid duplication across page CSS files
+------------------------------*/
+
+/* Buttons */
+.btn {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer
+}
+
+.btn-primary {
+  background: #8a2be2;
+  color: #fff
+}
+
+.btn-secondary {
+  background: #6c757d;
+  color: #fff
+}
+
+.btn-danger {
+  background: #a94442;
+  color: #fff
+}
+
+.btn-success {
+  background: #28a745;
+  color: #fff
+}
+
+/* Modal defaults (baseline for pages to override if needed) */
+.modal-bg {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, .45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 9999
+}
+
+.modal-content {
+  background: #fff;
+  color: #111;
+  max-width: 760px;
+  width: 100%;
+  border-radius: 10px;
+  padding: 28px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, .3);
+  box-sizing: border-box;
+  overflow: hidden
+}
+
+.modal-content h2 {
+  margin: 0 0 18px 0;
+  text-align: center;
+  font-size: 28px
+}
+
+.modal-content .lista-parcelas {
+  max-height: 55vh;
+  overflow: auto;
+  padding-right: 8px
+}
+
+.modal-btns,
+.modal-footer {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+  margin-top: 16px
+}
+
+.modal-btns button,
+.modal-footer button {
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600
+}
+
+/* Cards / grid used by homepage and saldo pages */
+.carrossel {
+  background-color: lightgray;
+  position: relative;
+  width: 100%;
+  height: 70vh;
+  overflow: hidden
+}
+
+.slides {
+  display: flex;
+  transition: transform 0.5s ease-in-out
+}
+
+.slide {
+  min-width: 100%;
+  height: 100%
+}
+
+.slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain
+}
+
+.grid-container {
+  display: flex;
+  justify-content: center;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 0 10px;
+  flex-wrap: nowrap;
+  overflow-x: auto
+}
+
+.servico-item {
+  display: flex;
+  justify-content: center;
+  flex: 0 0 auto
+}
+
+.servico-item .card {
+  width: 100%;
+  max-width: 280px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  transition: all .3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, .1);
+  background: #fff
+}
+
+.servico-item .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, .15);
+  border-color: var(--primary-color)
+}
+
+.servico-item .card-img-top {
+  height: 140px;
+  object-fit: contain;
+  padding: 15px;
+  border-bottom: 1px solid #eee
+}
+
+.servico-item .card-body {
+  padding: 15px;
+  text-align: center
+}
+
+.servico-item .card-text {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: var(--primary-color);
+  margin: 0
+}
+
+.prev,
+.next {
+  position: absolute;
+  top: 50%;
+  color: black;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+  border-radius: 50%;
+  font-size: 20px
+}
+
+.prev {
+  left: 10px
+}
+
+.next {
+  right: 10px
+}
+
+.prev:hover,
+.next:hover {
+  background-color: rgba(180, 37, 37, .8)
+}
+
+/* Reusable utility: circular button/box used across pages */
+.Bola {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  padding: 20px;
+  background: #600000;
+  color: #fff;
+  border: 3px solid #3b1f1f;
+  overflow: hidden
+}
+
+.Bola img {
+  max-width: 100%;
+  height: auto
+}
+
+/* Parcela/loan item style */
+.parcela-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(0, 0, 0, .04)
+}
+
+.emprestimo-card {
+  background: rgba(255, 255, 255, .9);
+  border-radius: 8px
+}
+
+/* small-screen adjustments for common components */
+@media (max-width:480px) {
+  .carrossel {
+    height: 50vh
+  }
+
+  .servico-item .card-img-top {
+    height: 120px;
+    padding: 10px
   }
 }

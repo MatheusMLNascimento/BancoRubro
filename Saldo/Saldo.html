@@ -18,7 +18,7 @@
       <!-- Logo -->
       <a href="../Profile/Profile.html" class="profile d-flex" style="text-decoration: none; color: white;">
         <div class="profileIcon d-flex align-items-center">
-          <img id="fotoPerfilSaldo" src="../imgs/ImagemCidade.png" class="fotoPerfil">
+          <img id="fotoPerfilSaldo" src="" class="fotoPerfil">
         </div>
         <p id="username">u</p>
       </a>
@@ -35,51 +35,102 @@
     <!--  Saldo -->
     <div class="mainCont">
       <div class="saldo">
-        <h1>Saldo</h1>
+        <h2>Saldo</h2>
         <div class="peidos">
           <i class="fa-solid fa-wallet"></i>
           <h1 id="saldoConta"></h1>
+        </div>
+        <br>
+        <h3 id="emprestimo">
+          Empréstimo restante
+          <button class="btn btn-link" onclick="abrirHistoricoEmprestimo()" title="Histórico de parcelas">
+            <i class="fa-solid fa-clock-rotate-left"></i>
+          </button>
+        </h1>
+        <div class="peidos">
+          <i class="fa-solid fa-wallet"></i>
+          <h1 id="saldoEmprestimo"></h1>
         </div>
       </div>
 
       <div class="Bolas">
         <a href="#" onclick="abrirDeposito(event)">
           <div class="Bola">
-            <img src="../Imgs/Saldo icons/pix.png" alt="">
+            <img src="../Imgs/Saldo icons/Dep.png" alt="">
           </div>
           <span class="descIcons">Depósito</span>
         </a>
-        <a href="#" onclick="abrirBoleto(event)">
-          <div class="Bola">
-            <img src="../Imgs/Saldo icons/barcode.png" alt="">
-          </div>
-          <span class="descIcons">Boleto</span>
-        </a>
         <a href="#" onclick="abrirSaque(event)">
           <div class="Bola">
-            <img src="../Imgs/Saldo icons/Pay.png" alt="">
+            <img src="../Imgs/Saldo icons/Saque.png" alt="">
           </div>
           <span class="descIcons">Saque</span>
         </a>
         <a href="#" onclick="abrirTransferencia(event)">
           <div class="Bola">
-            <img src="../Imgs/Saldo icons/bat.png" alt="">
+            <img src="../Imgs/Saldo icons/trasferencia.png" alt="">
           </div>
           <span class="descIcons">Transferência</span>
+        </a>
+        <a href="#" onclick="abrirEmprestimo(event)">
+          <div class="Bola">
+            <img src="../Imgs/Saldo icons/Emprestimo.png" alt="">
+          </div>
+          <span class="descIcons">Emprestimo</span>
         </a>
       </div>
     </div>
 
-    <!-- Slider  -->
-    <div class="slider">
-      <div class="slides">
-        <div class="slide">Slide 1</div>
-        <div class="slide">Slide 2</div>
-        <div class="slide">Slide 3</div>
-      </div>
+    <!-- GRID DE SERVIÇOS-->
+        <div class="servicos-grid">
+      <h3 class="section-title">Mais opções:</h3>
+      
+      <div class="grid-container">
+        <div class="servico-item">
+          <div class="card">
+            <img class="card-img-top" src="../Imgs/ContaGlobal.png" alt="Conta Global">
+            <div class="card-body">
+              <p class="card-text">Conta Global</p>
+            </div>
+          </div>
+        </div>
 
-      <button class="btn prev">⟨</button>
-      <button class="btn next">⟩</button>
+        <div class="servico-item">
+          <div class="card">
+            <img class="card-img-top" src="../Imgs/Hospedaria.png" alt="Hospedagem">
+            <div class="card-body">
+              <p class="card-text">Hospedagem</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="servico-item">
+          <div class="card">
+            <img class="card-img-top" src="../Imgs/morcegoGordo.png" alt="Conta Renda Fixa">
+            <div class="card-body">
+              <p class="card-text">Conta Renda Fixa</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="servico-item">
+          <div class="card">
+            <img class="card-img-top" src="../Imgs/ServicosBenefic.png" alt="Serviços Beneficentes">
+            <div class="card-body">
+              <p class="card-text">Serviços Beneficentes</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="servico-item">
+          <div class="card">
+            <img class="card-img-top" src="../Imgs/Investimentos.png" alt="Investimentos">
+            <div class="card-body">
+              <p class="card-text">Investimentos</p>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
 
   </main>

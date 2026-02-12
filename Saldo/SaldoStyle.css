@@ -1,219 +1,28 @@
 /* Importa apenas o root.css para estilos globais e utilitários */
 @import url("../root.css");
 
-body {
-  background-image: url("ImagemCidade.png");
-  background-size: cover;
-  background-repeat: no-repeat;
-  height: 100vh;
-  background-position: center;
-}
+/* Page-level customizations only; common components (modals, grid,
+   buttons) are defined in `root.css`. This file keeps unique layout
+   and sizing for the Saldo page. */
 
-.user {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-direction: row;
-  gap: 1rem;
-}
+html, body { zoom: 0.90; }
 
-.profileIcon img {
-  width: 50px;
-  height: 50px;
-  border-radius: 50%;
-  border: 2px solid white;
-  object-fit: cover;
-}
+.Bolas { max-width:100%; display:flex; flex-direction:row; flex-wrap:wrap; justify-content:space-between; text-align:center; margin:100px 1vw 0; }
 
-.profile {
-  gap: 1rem;
-}
+.Bolas a div img { width: 100%; max-width: 450px; height: auto; background-color:#600000; object-fit:contain; padding:50px; }
 
-.descIcons {
-  color: black;
-  font-size: 1.2rem;
-  text-decoration: none;
-  font-weight: bold;
-  font-style: none;
-}
+.Bola { width:180px; height:180px; }
 
-p {
-  padding-top: 15px;
-}
+.mainCont { margin: 0 5vw 120px; }
 
-.Bolas {
-  max-width: 100%;
-  display: flex;
-  flex-direction: row;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  text-align: center;
-  margin: 100px 1vw 0;
-}
+.saldo h1 { font-weight: bolder; font-size: 3vw; }
 
-a{
-  text-decoration: none;  
-}
+.peidos, .peidos h1, .peidos h2 { font-size: 2vw; display:flex; flex-direction:row }
 
-.Bolas a div img {
-  width: 110px;
-  height: 110px;
-}
+.card { background:white; color:black; padding:20px; border-radius:10px; text-align:center }
 
-.Bola {
-  text-decoration: none;
-  border: #3b1f1f solid 3px;
-  border-radius: 50%;
-  padding: 20px;
-}
+.btn { font-size:22px; padding:8px 12px }
 
-.mainCont {
-  margin: 0 5vw 120px;
-}
+.sair { padding:10px 20px; font-size:16px; background-color:#b2002d; color:white; border:none; border-radius:10px; cursor:pointer }
 
-.Bola:hover {
-  background-color: var(--accent-color);
-  cursor: pointer;
-}
-
-.saldo h1 {
-  font-weight: bolder;
-  font-size: 3vw;
-}
-
-.peidos,
-.peidos h1,
-.peidos h2 {
-  font-size: 2vw;
-  display: flex;
-  flex-direction: row;
-}
-
-/* Slider e outros estilos exclusivos da página permanecem aqui */
-.slider {
-  position: relative;
-  width: 100%;
-  height: 500px;
-  overflow: hidden;
-  border-top: 2px solid black;
-}
-
-.slides {
-  display: flex;
-  width: 100%;
-  transition: transform 0.4s ease;
-  height: 100%;
-}
-
-.slide {
-  width: 100%;
-  height: 100%;
-  flex-shrink: 0;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  font-size: 24px;
-}
-
-.card {
-  background: white;
-  color: black;
-  padding: 20px;
-  border-radius: 10px;
-  text-align: center;
-}
-
-.btn {
-  position: absolute;
-  top: 50%;
-  transform: translateY(-50%);
-  background: rgba(0, 0, 0, 0.5);
-  border: none;
-  color: white;
-  font-size: 22px;
-  padding: 8px 12px;
-  cursor: pointer;
-}
-
-.prev {
-  left: 5px;
-}
-
-.next {
-  right: 5px;
-}
-
-.modal-bg {
-  position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  background: rgba(0, 0, 0, 0.5);
-  z-index: 1000;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.modal-content {
-  background: rgba(255, 255, 255, 0.95);
-  border-radius: 20px;
-  padding: 2rem 2.5rem;
-  min-width: 30vw;
-  max-width: 50vw;
-  margin: auto;
-  box-shadow: 0 8px 32px #00000044;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 1rem;
-}
-
-.modal-content input {
-  width: 100%;
-  padding: 0.5rem;
-  border-radius: 10px;
-  border: 1px solid #ccc;
-  margin-bottom: 1rem;
-}
-
-.modal-content button {
-  border-radius: 10px;
-  border: none;
-  padding: 0.5rem 1.5rem;
-  background: var(--primary-color);
-  color: #fff;
-  font-weight: bold;
-  cursor: pointer;
-  margin: 0 0.5rem;
-}
-
-.modal-content button:hover {
-  background: var(--secondary-color);
-  color: #fff;
-  filter: brightness(1.1);
-  box-shadow: 0 2px 8px #00000022;
-  transition: background 0.2s, filter 0.2s;
-}
-
-.modal-content h2 {
-  margin-bottom: 0.5rem;
-}
-
-.modal-btns {
-  display: flex;
-  gap: 1rem;
-  width: 100%;
-  justify-content: center;
-}
-
-.sair {
-  padding: 10px 20px;
-  font-size: 16px;
-  background-color: #b2002d;
-  color: white;
-  border: none;
-  border-radius: 10px;
-  cursor: pointer;
-}
+/* Responsividade tweaks kept in root.css */
