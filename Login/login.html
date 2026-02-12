@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Login</title>
     <link rel="stylesheet" href="../root.css">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
     <link rel="stylesheet" href="login.css">
@@ -33,25 +33,22 @@
             <div class="login-container">
                 <h2>Seja Rubro</h2>
                 <div class="login">
-                    <form action="#" method="get" class="login-form">
+                    <form action="#" method="get" class="login-form" onsubmit="entrar(event)">
                         <label for="agency">Agência</label>
-                        <input inputmode="numeric" id="agencia" name="agencia" minlength="5" maxlength="5"
+                        <input inputmode="numeric" id="agencia" autocomplete="false" name="agencia" minlength="5" maxlength="6"
                             placeholder="xxxx-x" required />
 
                         <label for="contaCorrente">Conta Corrente</label>
-                        <input inputmode="numeric" id="contacorrente" name="contacorrente" placeholder="xxxxx-x" minlength="6" maxlength="6" required />
+                        <input inputmode="numeric" id="contacorrente" autocomplete="false" name="contacorrente" placeholder="xxxxx-x" minlength="6" maxlength="7" required />
 
                         <label for="password">senha</label>
-                        <input type="password" id="senha" name="senha" minlength="8" required onchange='conferesenha()' />
+                        <input type="password" id="senha" name="senha" minlength="8" required onchange='conferesenha()'/>
+
                         <button type="button" class="olho" onclick="toggleSenha()" aria-label="Mostrar senha">
-                            <i id="iconeOlho" class="fas fa-eye" aria-hidden="true"></i>
+                        <i id="iconeOlho" class="fas fa-eye" aria-hidden="true"></i>
                         </button>
 
-
-                        <label for="password">confirme sua senha</label>
-                        <input type="password" id="confirma" name="confirma" required onchange='conferesenha()' />
-
-                        <button type="submit" onclick="entrar()" class="btn-primary">Entrar</button>
+                        <button type="submit" class="btn-primary">Entrar</button>
                         <p>Não possuo conta. <a href="../Cadastro/cadastro.html">Cadastrar</a></p>
                     </form>
                 </div>

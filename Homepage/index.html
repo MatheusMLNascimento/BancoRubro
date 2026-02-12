@@ -37,7 +37,6 @@
               <a href="#">Cartão</a>
               <a href="#">Investimentos</a>
               <a href="#">Seguros</a>
-              <a href="#">Nossa história</a>
             </nav>
           </div>
 
@@ -52,11 +51,34 @@
               <a href="#">Consultoria</a>
             </nav>
           </div>
+
+          <!--TENTNDO O NGC AQUI--- QUALQUER COISA É SÓ COMENTAR ESSA PARTE! -->
+          <div class="menu">
+            <input type="checkbox" id="toggle-historia" hidden>
+            <label for="toggle-historia" class="historia-link">Nossa história</label>
+            
+            <section class="painel-historia">
+              <div class="conteudo-historia">
+                
+                <p>
+                  O Banco Rubro nasceu da ideia de unir tradição e inovação a partir da ideia do renomado
+                  conde DexVram. Ele precisava de um banco que fosse o mais vermelho e bonito possível.
+                  <br>
+                  Desde 2025, ajudamos nossos clientes a investir com propósito e segurança.
+                </p>
+              </div>
+            </section>
+          </div>
+
         </div>
+
+
+        
 
         <div class="d-flex flex-direction-row" style="gap: 2vw">
           <button class="rubroplus">
-            Rubro <span class="plus">PLUS</span>
+            Rubro 
+            <a href="../Login/login.html"><span class="plus">PLUS</span></a>
           </button>
           <a href="../Cadastro/cadastro.html"><button class="rubrostandard">Quero ser Rubro</button></a>
           <a href="../Login/login.html"><button class="rubrostandard">Entrar</button></a>
@@ -94,36 +116,86 @@
       </div>
       <!--CARDS ARRUMADINHOS-->
 
-      <div class="container">
-        <div class="row">
-          <div class="col-sm">
-            <div class="card" style="width: 18rem;">
-              <img class="card-img-top" src="../Imgs/CartaoRubro.png" alt="Card image cap">
-                <div class="card-body">
-                  <p class="card-text">Moguerço goordo</p>
-                </div>
-              </div>
-          </div>
-
-          <div class="col-sm">
-             <div class="card" style="width: 18rem;">
-              <img class="card-img-top" src="../Imgs/AppRubro.png" alt="Card image cap">
-                <div class="card-body">
-                  <p class="card-text">GASTE TUDO!!!!</p>
-                </div>
-              </div>
-          </div>
-
-          <div class="col-sm">
-              <div class="card" style="width: 18rem;">
-                <img class="card-img-top" src="../Imgs/Consorcio.png" alt="Card image cap">
-                  <div class="card-body">
-                    <p class="card-text">Compre castelos!</p>
+      <div class="slider">
+        <div class="lSlides">
+          <div class="lSlide">
+            
+            <div class="container">
+              <div class="row">
+                <div class="col-sm">
+                  <div class="card" style="width: 18rem;">
+                    <img class="card-img-top" src="../Imgs/CartaoRubro.png" alt="Card image cap">
+                      <div class="card-body">
+                        <p class="card-text">Conta - Poupança</p>
+                      </div>
                   </div>
               </div>
           </div>
-          
         </div>
+        <div class="lSlides">
+          <div class="lSlide">
+            
+            <div class="container">
+              <div class="row">
+                <div class="col-sm">
+                  <div class="card" style="width: 18rem;">
+                    <img class="card-img-top" src="../Imgs/Consorcio.png" alt="Card image cap">
+                      <div class="card-body">
+                        <p class="card-text">Viagens e Castelos</p>
+                      </div>
+                  </div>
+              </div>
+          </div>
+        </div>
+        <div class="lSlides">
+          <div class="lSlide">
+            
+            <div class="container">
+              <div class="row">
+                <div class="col-sm">
+                  <div class="card" style="width: 18rem;">
+                    <img class="card-img-top" src="../Imgs/AppRubro.png" alt="Card image cap">
+                      <div class="card-body">
+                        <p class="card-text">Conta - Poupança</p>
+                      </div>
+                  </div>
+              </div>
+          </div>
+        </div>
+        <div class="lSlides">
+          <div class="lSlide">
+            
+            <div class="container">
+              <div class="row">
+                <div class="col-sm">
+                  <div class="card" style="width: 18rem;">
+                    <img class="card-img-top" src="../Imgs/AppRubro.png" alt="Card image cap">
+                      <div class="card-body">
+                        <p class="card-text">N sei oq n sei oq</p>
+                      </div>
+                  </div>
+              </div>
+          </div>
+        </div>
+
+        <div class="lSlides">
+          <div class="lSlide">
+            
+            <div class="container">
+              <div class="row">
+                <div class="col-sm">
+                  <div class="card" style="width: 18rem;">
+                    <img class="card-img-top" src="../Imgs/AppRubro.png" alt="Card image cap">
+                      <div class="card-body">
+                        <p class="card-text">Pipipippopopo</p>
+                      </div>
+                  </div>
+              </div>
+          </div>
+        </div>
+        
+        <button class="btn prev">⟨</button>
+        <button class="btn next">⟩</button>
       </div>
     </main>
     <br><br><br>
@@ -132,7 +204,6 @@
       <div class="container py-3">
         <div>Desenvolvedores: Ana C, Matheus M, Rafaela F, Vinicius M</div>
         <div>Rubro™ 2025</div>
-        <div>2025</div>
       </div>
     </footer>
     <script src="js.js"></script>

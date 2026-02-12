@@ -1,17 +1,19 @@
-/* ------------------------------
-   1. FONTES E TIPOGRAFIA GLOBAL
----------------------------------*/
 @import url("https://fonts.googleapis.com/css2?family=Cinzel+Decorative&display=swap");
+@import url("../root.css");
 
 body {
   margin: 0;
   font-family: "Cinzel Decorative", cursive;
 }
 
-/* Responsividade de fontes */
+/* Responsividade de fontes e estilos exclusivos da homepage */
 h2 {
-  /* Sangue render */
   font-size: 2vw;
+}
+
+.logo {
+  height: 7vh;
+  width: 3vw;
 }
 
 .banco {
@@ -19,31 +21,12 @@ h2 {
 }
 
 .section-title {
-  /* lista */
   font-size: 1.5vw;
   margin-top: 30px;
   margin-bottom: 15px;
 }
 
-.flex-box {
-  /* little boxes*/
-  font-size: 1.2vw;
-  flex: 1 1 calc(20% - 15px);
-  min-width: 150px;
-  background-color: salmon;
-  border: 2px solid #a94442;
-  padding: 20px;
-  text-align: center;
-  border-radius: 10px;
-  color: #3b1f1f;
-  font-weight: bold;
-}
-
 @media (max-width: 768px) {
-  body {
-    font-size: 1rem;
-  }
-
   h2 {
     font-size: 6vw;
   }
@@ -51,35 +34,13 @@ h2 {
   .section-title {
     font-size: 5vw;
   }
-
-  .flex-box {
-    font-size: 4vw;
-  }
 }
 
-.icon-white {
-  color: white;
+.flex-box {
+  font-size: 1.2vw;
 }
 
-footer {
-  position: static;
-  bottom: 0;
-  width: 100%;
-  height: 100px;
-  text-align: center;
-  font-size: 0.9rem;
-}
-
-.logo {
-  height: 5vh;
-}
-
-/* ------------------------------
-   3. CONTEÚDO PRINCIPAL
----------------------------------*/
-main .text-center {
-  margin-bottom: 50px;
-}
+/* Outros estilos exclusivos da homepage abaixo */
 
 /* ------------------------------
    4. FLEXBOX DE SEÇÕES
@@ -103,6 +64,66 @@ main .text-center {
   color: #3b1f1f;
   font-weight: bold;
 }
+
+/* ------------------------------
+   DROPDOWN HISTÓRIA
+---------------------------------*/
+
+.historia-link {
+  display: block;
+  padding: 12px 20px;
+  text-decoration: none;
+  color: rgb(255, 255, 255);
+  font-weight: 100;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.historia-link:hover {
+  color: #ffffff; 
+}
+
+.painel-historia {
+  position: absolute;        
+  top: 100%;               
+  left: 50%;                
+  transform: translateX(-50%); 
+  width: 90vw;               
+  max-width: 1200px;         
+  background-color: rgb(121, 21, 21);
+  overflow: hidden;
+  max-height: 0;             
+  opacity: 0;
+  transition: all 0.5s ease;
+  z-index: 999;              
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  padding: 0;               
+  border-radius: 8px;        
+}
+
+#toggle-historia:checked ~ .painel-historia {
+  max-height: 300px;        
+  opacity: 1;
+  padding: 30px 5vw;         
+}
+
+.conteudo-historia {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.conteudo-historia h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.conteudo-historia p {
+  font-size: 1.2rem;
+  line-height: 1.6;
+}
+
 
 /* ------------------------------
    5. ANIMAÇÕES DE HOVER
@@ -132,7 +153,9 @@ main .text-center {
 
 .plus {
   font-weight: bolder;
-  color: blueviolet;
+  color: red;
+  text-decoration: none;
+  display: inline-block;
   margin: 0;
 }
 
@@ -246,8 +269,38 @@ main .text-center {
 .slide img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
 }
+
+/*slides menores*/
+.slider {
+  position: relative;
+  width: 100%;
+  height: 500px;
+  overflow: hidden;
+  border-top: 2px solid black;
+}
+
+.lSlides {
+  display: flex;
+  width: 100%;
+  transition: transform 0.4s ease;
+  height: 100%;
+}
+
+.lSlide {
+  width: 100%;
+  height: 100%;
+  flex-shrink: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 24px;
+}
+
+
+
+
 
 /* Botões de navegação */
 .prev,

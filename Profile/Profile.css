@@ -2,6 +2,7 @@
    1. FONTES E TIPOGRAFIA GLOBAL
 ---------------------------------*/
 @import url("https://fonts.googleapis.com/css2?family=Cinzel+Decorative&display=swap");
+@import url("../root.css");
 
 body {
   margin: 0;
@@ -20,12 +21,6 @@ input {
   height: 4vh;
 }
 
-@media (max-width: 768px) {
-  body {
-    font-size: 1rem;
-  }
-}
-
 .logo {
   height: 5vh;
 }
@@ -33,7 +28,6 @@ input {
 /* ------------------------------
    3. CONTEÚDO PRINCIPAL
 ---------------------------------*/
-
 
 .profile-container {
   display: flex;
@@ -44,6 +38,7 @@ input {
   border-radius: 2vw;
   background-color: var(--primary-color);
   color: white;
+  text-align: center;
 }
 
 .fotoPerfil {
@@ -61,6 +56,12 @@ input {
   height: 30vh;
   display: flex;
   justify-content: center;
+}
+
+.Dados {
+  display: flex;
+  flex-direction: row;
+  gap: 3vw;
 }
 
 .button-perfil {
@@ -88,4 +89,73 @@ input {
   gap: 2vw;
   margin: 1.5vh auto;
   justify-content: space-between;
+}
+
+.box-row input {
+  width: 25vw;
+  border-radius: 10px;
+}
+
+@media (max-width: 768px) {
+  body {
+    font-size: 1rem;
+  }
+}
+
+/* perfil: círculo com overlay centralizado e botão abaixo */
+.profile-photo {
+  position: relative;
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  border: 2px white solid;
+  overflow: hidden;
+  margin: 0 auto;
+  background: rgba(0, 0, 0, 0.6); 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.profile-photo img.fotoPerfil {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.profile-photo .overlay-text {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: center;
+  font-weight: 700;
+  font-size: 14px;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
+  pointer-events: none;
+  user-select: none;
+  padding: 6px;
+}
+
+.foto-controls {
+  text-align: center;
+  margin-top: 10px;
+  height: 40px;
+  width: 160px;
+  font-size: 1vw;
+  display: grid;
+  grid-template-areas: "stack";
+}
+
+.foto-controls * {
+  grid-area: stack;
+}
+
+.foto-controls input[type="file"] {
+  opacity: 0;
+  width: 160px;
+  height: 40px;
+  cursor: pointer;
 }

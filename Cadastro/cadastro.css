@@ -1,3 +1,5 @@
+@import url("../root.css");
+
 /* ------------------------------
    1. FONTES E TIPOGRAFIA GLOBAL
 ---------------------------------*/
@@ -10,7 +12,7 @@ body {
   background-color: var(--primary-color);
 }
 
-/* Responsividade de fontes */
+/* Responsividade de fontes e estilos exclusivos do cadastro */
 h2 {
   font-size: 2.5vw;
 }
@@ -24,26 +26,18 @@ h2 {
 }
 
 @media (max-width: 700px) {
-  body {
-    font-size: 1rem;
-  }
-
   .cadastro-container {
     min-width: 60vw;
   }
-
   h2 {
     font-size: 6vw;
   }
-
   .section-title {
     font-size: 5vw;
   }
-
   .flex-box {
     font-size: 4vw;
   }
-
 }
 
 /* ------------------------------

@@ -1,6 +1,4 @@
-/* ------------------------------
-   1. FONTES E TIPOGRAFIA GLOBAL
----------------------------------*/
+@import url("../root.css");
 @import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative&display=swap');
 
 body {
@@ -8,15 +6,6 @@ body {
   font-family: 'Cinzel Decorative', cursive;
   font-size: 1.45rem;
   background-color: var(--primary-color);
-}
-
-@media (max-width: 700px) {
-  body {
-    font-size: 1rem;
-  }
-  .login-container {
-    min-width: 60vw;
-  }
 }
 
 header,
@@ -62,6 +51,15 @@ footer {
   background: rgba(255, 255, 255, 0.7);
 }
 
+@media (max-width: 700px) {
+  body {
+    font-size: 1rem;
+  }
+  .login-container {
+    min-width: 60vw;
+  }
+}
+
 label, input {
     border-radius: 15px;
     border: none;
@@ -70,8 +68,10 @@ label, input {
 input {
     font-size: larger;
     font-weight: bold;
+    width: 100%;
+    padding: 10px 40px 10px 10px;
+    font-size: 16px;
 }
-
 
 .login-container h2 {
   font-size: 60px;
@@ -80,12 +80,6 @@ input {
 .input-container {
   position: relative;
   width: 250px;
-}
-
-input {
-  width: 100%;
-  padding: 10px 40px 10px 10px;
-  font-size: 16px;
 }
 
 .olho, #iconeOlho {
