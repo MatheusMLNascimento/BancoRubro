@@ -7,10 +7,18 @@
 html,
 body {
   zoom: 0.95;
+  height: 100%;
+  margin: 0;
+}
+
+.foto-controls:hover {
+  cursor: pointer;
 }
 
 body {
   margin: 0;
+  display: flex;
+  flex-direction: column;
   font-family: "Cinzel Decorative", cursive;
   background-image: url(../Imgs/ImagemCidade.png);
   background-repeat: no-repeat;
@@ -28,6 +36,10 @@ input {
 
 .logo {
   height: 5vh;
+}
+
+footer {
+  margin-top: auto;
 }
 
 /* ------------------------------

@@ -1,28 +1,334 @@
 /* Importa apenas o root.css para estilos globais e utilitários */
 @import url("../root.css");
 
-/* Page-level customizations only; common components (modals, grid,
-   buttons) are defined in `root.css`. This file keeps unique layout
-   and sizing for the Saldo page. */
+.histEmp {
+  font-size: 16px;
+  margin-left: 8px;
+  font-weight: 500;
+}
 
-html, body { zoom: 0.90; }
+.servico-item:hover {
+  cursor: pointer;
+}
 
-.Bolas { max-width:100%; display:flex; flex-direction:row; flex-wrap:wrap; justify-content:space-between; text-align:center; margin:100px 1vw 0; }
+.Bolas {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 4vw;
+  justify-content: center; /* centraliza as colunas do grid */
+  justify-items: center; /* centraliza o conteúdo de cada célula */
+  align-items: center;
+}
 
-.Bolas a div img { width: 100%; max-width: 450px; height: auto; background-color:#600000; object-fit:contain; padding:50px; }
+.Bola {
+  width: 10vw;
+  height: 20vh;
+  background: linear-gradient(135deg, #8b0000, #b2002d);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(139, 0, 0, 0.2);
+}
 
-.Bola { width:180px; height:180px; }
+.Bola:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(139, 0, 0, 0.3);
+}
 
-.mainCont { margin: 0 5vw 120px; }
+.Bola i {
+  color: white;
+  font-size: 28px;
+}
 
-.saldo h1 { font-weight: bolder; font-size: 3vw; }
+.Bolas a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+  color: inherit;
+}
 
-.peidos, .peidos h1, .peidos h2 { font-size: 2vw; display:flex; flex-direction:row }
+.descIcons {
+  display: block;
+  margin-top: 10px;
+  font-weight: 600;
+  color: #333;
+  text-align: center; /* centraliza o texto abaixo da bola */
+}
 
-.card { background:white; color:black; padding:20px; border-radius:10px; text-align:center }
+.user {
+  font-size: 22px;
+  font-weight: bold;
+  margin-top: 20px;
+  display: flex;
+  flex-direction: row;
+  gap: 2rem;
+}
 
-.btn { font-size:22px; padding:8px 12px }
+.saldo-dashboard {
+  background: white;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  margin: 30px 0;
+}
 
-.sair { padding:10px 20px; font-size:16px; background-color:#b2002d; color:white; border:none; border-radius:10px; cursor:pointer }
+.saldo-header {
+  display: flex;
+  justify-content: between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.saldo-header h2 {
+  color: #600000;
+  font-size: 1.5rem;
+  margin: 0;
+}
+
+.saldo-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.saldo-item {
+  border-left: 4px solid #8b0000;
+  padding-left: 20px;
+}
+
+.saldo-label {
+  color: #666;
+  font-size: 0.9rem;
+  margin-bottom: 5px;
+}
+
+.saldo-value {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #333;
+  margin: 10px 0;
+}
+
+.saldo-detail {
+  color: #888;
+  font-size: 0.85rem;
+}
+
+.card {
+  background: white;
+  color: black;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.btn {
+  font-size: 22px;
+  transition: all 0.3s ease;
+  padding: 8px 12px;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  transition: all 0.3s ease;
+}
+
+.sair {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #b2002d;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.servicos-grid {
+  margin: 60px 0;
+}
+
+.section-title {
+  color: #600000;
+  font-size: 1.5rem;
+  margin-bottom: 25px;
+  font-weight: 600;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.servico-item .card {
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  height: 100%;
+}
+
+.servico-item .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.servico-item i {
+  color: #8b0000;
+  margin-bottom: 15px;
+}
+
+.card-text {
+  font-weight: 600;
+  color: #333;
+  font-size: 0.9rem;
+}
 
 /* Responsividade tweaks kept in root.css */
+
+.saldo-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+  margin: 40px 0;
+}
+
+.saldo-card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  border-left: 4px solid #8b0000;
+}
+
+.saldo-card.primary {
+  border-left-color: #8b0000;
+}
+
+.saldo-card.secondary {
+  border-left-color: #ff6b6b;
+}
+
+.saldo-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+  color: #666;
+}
+
+.saldo-value {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #333;
+  margin: 10px 0;
+}
+
+.saldo-footer {
+  color: #888;
+  font-size: 0.9rem;
+}
+
+.promo-banner {
+  background: linear-gradient(135deg, #e12626 0%, #600000 100%);
+  color: white;
+  margin: 60px 0;
+  padding: 2 vw 0;
+}
+
+.promo-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px;
+}
+
+.promo-image img {
+  max-width: 500px;
+  height: auto;
+  width: 100%;
+  border-radius: 14px;
+}
+
+.promo-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 30px;
+  gap: 100px;
+}
+
+.btn-promo {
+  background: white;
+  color: #640505;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Comparação de Cartões */
+.cards-comparison {
+  padding: 60px 0;
+}
+
+.comparison-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* Força 3 colunas */
+  gap: 25px;
+  align-items: stretch; /* Faz todos terem mesma altura */
+}
+
+.card-option {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  position: relative;
+  border: 2px solid transparent;
+}
+
+.card-option.featured {
+  border-color: #8b0000;
+  transform: scale(1.05);
+}
+
+.badge {
+  background: #8b0000;
+  color: white;
+  padding: 5px 15px;
+  border-radius: 15px;
+  font-size: 0.8rem;
+  position: absolute;
+  top: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.card-price {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #8b0000;
+  margin: 15px 0;
+}
+
+.btn-card {
+  background: #8b0000;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 25px;
+  width: 100%;
+  margin-top: 20px;
+}
+
+.btn-card.featured {
+  background: #600000;
+}

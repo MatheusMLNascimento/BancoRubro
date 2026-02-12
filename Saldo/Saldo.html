@@ -19,8 +19,8 @@
       <a href="../Profile/Profile.html" class="profile d-flex" style="text-decoration: none; color: white;">
         <div class="profileIcon d-flex align-items-center">
           <img id="fotoPerfilSaldo" src="" class="fotoPerfil">
+          <p id="username">u</p>
         </div>
-        <p id="username">u</p>
       </a>
 
       <div class="user">
@@ -33,62 +33,79 @@
 
   <main>
     <!--  Saldo -->
-    <div class="mainCont">
-      <div class="saldo">
-        <h2>Saldo</h2>
-        <div class="peidos">
-          <i class="fa-solid fa-wallet"></i>
-          <h1 id="saldoConta"></h1>
+    <section class="saldo-dashboard">
+      <div class="saldo-header">
+        <h2>Sua conta:</h2>
+      </div>
+      <div class="saldo-grid">
+        <div class="saldo-item">
+          <div class="saldo-label">Saldo Disponível</div>
+          <div class="saldo-value" id="saldoConta">R$ 0,00</div>
+          <div class="saldo-detail"><button onclick="abrirHistoricoInvestimento()" class="btn">
+             <i class="fa-solid fa-money-bill-trend-up" style="font-size:4vh;"></i>
+            Abrir Investimentos</button></div>
         </div>
-        <br>
-        <h3 id="emprestimo">
-          Empréstimo restante
-          <button class="btn btn-link" onclick="abrirHistoricoEmprestimo()" title="Histórico de parcelas">
-            <i class="fa-solid fa-clock-rotate-left"></i>
-          </button>
-        </h1>
-        <div class="peidos">
-          <i class="fa-solid fa-wallet"></i>
-          <h1 id="saldoEmprestimo"></h1>
+        <div class="saldo-item">
+          <div class="saldo-label">Empréstimo Restante</div>
+          <div class="saldo-value" id="saldoEmprestimo">R$ 0,00</div>
+          <div class="saldo-detail">
+            <button class="btn" onclick="abrirHistoricoEmprestimo()" title="Histórico de parcelas">
+              <i class="fa-solid fa-clock-rotate-left" style="font-size:4vh;"></i>
+              Histórico de Empréstimos
+            </button>
+          </div>
         </div>
       </div>
+    </section>
 
-      <div class="Bolas">
-        <a href="#" onclick="abrirDeposito(event)">
-          <div class="Bola">
-            <img src="../Imgs/Saldo icons/Dep.png" alt="">
-          </div>
-          <span class="descIcons">Depósito</span>
-        </a>
-        <a href="#" onclick="abrirSaque(event)">
-          <div class="Bola">
-            <img src="../Imgs/Saldo icons/Saque.png" alt="">
-          </div>
-          <span class="descIcons">Saque</span>
-        </a>
-        <a href="#" onclick="abrirTransferencia(event)">
-          <div class="Bola">
-            <img src="../Imgs/Saldo icons/trasferencia.png" alt="">
-          </div>
-          <span class="descIcons">Transferência</span>
-        </a>
-        <a href="#" onclick="abrirEmprestimo(event)">
-          <div class="Bola">
-            <img src="../Imgs/Saldo icons/Emprestimo.png" alt="">
-          </div>
-          <span class="descIcons">Emprestimo</span>
-        </a>
-      </div>
+    <div class="Bolas">
+      <a href="#" onclick="abrirDeposito(event)">
+        <div class="Bola">
+          <i class="fa-solid fa-money-bill-wave" style="font-size:36px;" aria-hidden="true"></i>
+        </div>
+        <span class="descIcons">Depósito</span>
+      </a>
+      <a href="#" onclick="abrirSaque(event)">
+        <div class="Bola">
+          <i class="fa-solid fa-hand-holding-dollar" style="font-size:36px;" aria-hidden="true"></i>
+        </div>
+        <span class="descIcons">Saque</span>
+      </a>
+      <a href="#" onclick="abrirTransferencia(event)">
+        <div class="Bola">
+          <i class="fa-solid fa-arrow-right-arrow-left" style="font-size:36px;" aria-hidden="true"></i>
+        </div>
+        <span class="descIcons">Transferência</span>
+      </a>
+      <a href="#" onclick="abrirEmprestimo(event)">
+        <div class="Bola">
+          <i class="fa-solid fa-piggy-bank" style="font-size:36px;" aria-hidden="true"></i>
+        </div>
+        <span class="descIcons">Empréstimo</span>
+      </a>
+      <a href="#" onclick="abrirInvestimento(event)">
+        <div class="Bola">
+          <i class="fa-solid fa-money-bill-trend-up" style="font-size:36px;" aria-hidden="true"></i>
+        </div>
+        <span class="descIcons">Investimento</span>
+      </a>
+      <a href="#" onclick="abrirExtrato(event)">
+        <div class="Bola">
+          <i class="fa-solid fa-building-columns" style="font-size:36px;" aria-hidden="true"></i>
+        </div>
+        <span class="descIcons">Extrato</span>
+      </a>
+    </div>
     </div>
 
     <!-- GRID DE SERVIÇOS-->
-        <div class="servicos-grid">
-      <h3 class="section-title">Mais opções:</h3>
-      
+    <div class="servicos-grid">
+      <h3 class="section-title text-center">Mais opções:</h3>
+      <br>
       <div class="grid-container">
         <div class="servico-item">
-          <div class="card">
-            <img class="card-img-top" src="../Imgs/ContaGlobal.png" alt="Conta Global">
+          <div class="card text-center py-4">
+            <i class="fa-solid fa-globe" style="font-size:48px;" aria-hidden="true"></i>
             <div class="card-body">
               <p class="card-text">Conta Global</p>
             </div>
@@ -96,8 +113,8 @@
         </div>
 
         <div class="servico-item">
-          <div class="card">
-            <img class="card-img-top" src="../Imgs/Hospedaria.png" alt="Hospedagem">
+          <div class="card text-center py-4">
+            <i class="fa-solid fa-house" style="font-size:48px;" aria-hidden="true"></i>
             <div class="card-body">
               <p class="card-text">Hospedagem</p>
             </div>
@@ -105,8 +122,8 @@
         </div>
 
         <div class="servico-item">
-          <div class="card">
-            <img class="card-img-top" src="../Imgs/morcegoGordo.png" alt="Conta Renda Fixa">
+          <div class="card text-center py-4">
+            <i class="fa-solid fa-coins" style="font-size:48px;" aria-hidden="true"></i>
             <div class="card-body">
               <p class="card-text">Conta Renda Fixa</p>
             </div>
@@ -114,28 +131,76 @@
         </div>
 
         <div class="servico-item">
-          <div class="card">
-            <img class="card-img-top" src="../Imgs/ServicosBenefic.png" alt="Serviços Beneficentes">
+          <div class="card text-center py-4">
+            <i class="fa-solid fa-hand-holding-heart" style="font-size:48px;" aria-hidden="true"></i>
             <div class="card-body">
               <p class="card-text">Serviços Beneficentes</p>
             </div>
           </div>
         </div>
+      </div>
+    </div>
+    </div>
+    </div>
 
-        <div class="servico-item">
-          <div class="card">
-            <img class="card-img-top" src="../Imgs/Investimentos.png" alt="Investimentos">
-            <div class="card-body">
-              <p class="card-text">Investimentos</p>
-            </div>
+    <section class="promo-banner">
+      <div class="container">
+        <div class="promo-content">
+          <div class="promo-text">
+            <h3>Cartão de Crédito Rubro Black</h3>
+            <p>Limite especial com cashback de 1% em todas as compras</p>
+            <button class="btn-promo">Solicitar agora</button>
+          </div>
+          <div class="promo-image">
+            <img src="../Imgs/CartaoRubro.png" alt="Cartão Rubro Black">
           </div>
         </div>
       </div>
-    </div>
+    </section>
+
+    <section class="cards-comparison">
+      <div class="container">
+        <h3 class="text-center mb-5">Escolha o cartão ideal para você</h3>
+        <div class="comparison-grid">
+          <div class="card-option">
+            <h5>Rubro Basic</h5>
+            <div class="card-price">Grátis</div>
+            <ul>
+              <li>Limite até R$ 2.000</li>
+              <li>App mobile</li>
+            </ul>
+            <button class="btn-card">Saiba mais</button>
+          </div>
+          <div class="card-option featured">
+            <div class="badge">Recomendado</div>
+            <h5>Rubro</h5>
+            <div class="card-price">R$ 50/mês</div>
+            <ul>
+              <li>Limite personalizado</li>
+              <li>Cashback 1%</li>
+              <li>Seguro gratuito</li>
+            </ul>
+            <button class="btn-card featured">Solicitar</button>
+          </div>
+          <div class="card-option">
+            <h5>Rubro Das-Trevas</h5>
+            <div class="card-price">R$ 120/mês</div>
+            <ul>
+              <li>ilimitado</li>
+              <li>Cashback 2%</li>
+              <li>Concierge 24h</li>
+            </ul>
+            <button class="btn-card">Solicitar</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
 
   </main>
 
   <!-- Footer -->
+  <br>
   <footer>
     <div class="container py-3">
       <div>Desenvolvedores: Ana C, Matheus M, Rafaela F, Vinicius M</div>

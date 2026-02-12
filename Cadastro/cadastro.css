@@ -5,29 +5,29 @@
 ---------------------------------*/
 @import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative&display=swap');
 
-html,
-body {
-  zoom: 0.90;
-}
 
 body {
   margin: 0;
   font-family: 'Cinzel Decorative', cursive;
   font-size: 1.6rem;
-  background-color: var(--primary-color);
+  background-color: #350c0c;
+}
+
+header a {
+  font-size: 2.5vw;
 }
 
 /* Responsividade de fontes e estilos exclusivos do cadastro */
 h2 {
-  font-size: 2.5vw;
+  font-size: 6vh;
 }
 
 .section-title {
-  font-size: 1.5vw;
+  font-size: 1vw;
 }
 
 .flex-box {
-  font-size: 1.2vw;
+  font-size: 1vw;
 }
 
 @media (max-width: 700px) {
@@ -55,15 +55,10 @@ h2 {
 }
 
 
-.corpse {
-  /*background-image: url('../Imgs/ImagemCidade.png');*/
-  background-color: #560c0c;
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
+main {
   padding-top: 2vh;
   width: 100%;
-  height: 100%;
+  height: 1000%;
 }
 
 /* ------------------------------
@@ -73,7 +68,7 @@ h2 {
 
 .cadastro-container {
   margin: 2rem auto;
-  padding: 2rem;
+  padding: 3vw;
   border: 1px solid #ccc;
   border-radius: 40px;
   box-shadow: 0 4px 20px #00000033;
@@ -83,27 +78,24 @@ h2 {
   justify-content: center;
   align-items: center;
   gap: 0.6rem;
-  width: 40vw;
+  width: 40%;
   background: rgba(255, 255, 255, 0.7);
-}
-
-.cadastro-container h2 {
-  font-size: 60px;
 }
 
 .cadastro-container label {
   display: block;
   width: 100%;
   text-align: left;
-  padding: 0 1.7vw;
-  font-size: 24px;
+  padding: 0;
+  padding: 0 .5rem;
+  font-size: 17px;
   margin: 0;
 }
 
 .cadastro-container input {
   padding: 0.4rem 0.6rem;
   font-size: 1rem;
-  width: 80%;
+  width: 100%;
   max-width: 300px;
   margin: 0.4rem auto;
   display: block;
@@ -115,7 +107,12 @@ h2 {
 
 .cadastro-form p {
   margin-top: 0.5vw;
-  font-size: 15px;
+  font-size: 18px;
+}
+
+.cadastro-container a{
+  color: #237df3;
+  text-decoration: none;
 }
 
 .btn-primary {
@@ -126,4 +123,8 @@ h2 {
   border-radius: 20px;
   border: none;
   color: #fff;
+}
+
+.senha-container {
+  display: flex;
 }
